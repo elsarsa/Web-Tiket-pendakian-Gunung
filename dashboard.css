@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f7fa;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #3d4f0c, #25e92f);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background: #3d4f0c;
+  color: white;
+  padding-top: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: #32ac3c;
+}
+
+/* MAIN CONTENT */
+main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+}
+
+.card h3 {
+  color: #2a5298;
+}
+
+/* TABLE */
+.container {
+  padding: 30px;
+  margin-left: 220px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #2a5298;
+  color: white;
+}
+
+button {
+  background: #fafafa;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1e3c72;
+}
+
+/* FORM POPUP */
+.form-popup {
+  display: none;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 300px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.form-popup input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.close-btn {
+  background: #aaa;
+}
+

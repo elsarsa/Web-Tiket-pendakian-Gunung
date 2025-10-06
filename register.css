@@ -1,0 +1,60 @@
+/* Gaya dasar halaman */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Kotak form */
+.register-container {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 25px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 380px;
+}
+
+/* Judul */
+.register-container h2 {
+  margin-bottom: 30px;
+  font-weight: 500;
+  font-size: 22px;
+  color: #111;
+}
+
+/* Input */
+.register-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 15px;
+  background-color: #d9d9d9;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Tombol Daftar */
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #43550e; /* hijau tua */
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 17px;
+  cursor: pointer;
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+  transition: 0.2s;
+}
+
+/* Hover */
+.register-container button:hover {
+  background-color: #3a4a0c;
+  transform: translateY(-2px);
+}
